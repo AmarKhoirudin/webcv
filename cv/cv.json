@@ -58,13 +58,20 @@
         }
       ],
       "skills": [
-        { "category": "Backend", "items": "Go (Golang), Node.js, Python, PHP, Laravel" },
-        { "category": "Frontend & Mobile", "items": "JavaScript, React.js, React Native" },
-        { "category": "Database", "items": "MySQL (schema design & query optimization)" },
-        { "category": "Architecture & APIs", "items": "RESTful API, System Integration, Authentication & Authorization, SMPP" },
-        { "category": "Workflow & Tools", "items": "Git, Git Workflow, Technical Documentation" }
+        { "category": "Backend", "items": "Go (Golang, Gin, GORM), Node.js, Python, PHP, Laravel" },
+        { "category": "Frontend & Mobile", "items": "JavaScript, React.js, React Native, Vite, Tailwind CSS" },
+        { "category": "Database", "items": "PostgreSQL, MySQL (schema design & query optimization)" },
+        { "category": "Architecture & APIs", "items": "RESTful API, System Integration, Authentication & Authorization (JWT, OTP), SMPP" },
+        { "category": "Workflow & Tools", "items": "Git, Git Workflow, Docker, Technical Documentation" }
       ],
       "projects": [
+        {
+          "name": "Edu Zelindra",
+          "tag": "edu.zelindra.my.id",
+          "stack": "Go (Gin, GORM), PostgreSQL, React, Vite, Tailwind CSS",
+          "summary": "Integrated tutoring platform combining a public registration portal, educational blog CMS, and multi-role LMS for students, tutors, and admins.",
+          "demo": "../demos/edu-zelindra/index.html"
+        },
         {
           "name": "RecehFoods",
           "tag": "Personal Project",
@@ -165,13 +172,20 @@
         }
       ],
       "skills": [
-        { "category": "Backend", "items": "Go (Golang), Node.js, Python, PHP, Laravel" },
-        { "category": "Frontend & Mobile", "items": "JavaScript, React.js, React Native" },
-        { "category": "Database", "items": "MySQL (perancangan skema & optimasi query)" },
-        { "category": "Arsitektur & API", "items": "RESTful API, Integrasi Sistem, Autentikasi & Otorisasi, SMPP" },
-        { "category": "Alur Kerja & Tools", "items": "Git, Git Workflow, Dokumentasi Teknis" }
+        { "category": "Backend", "items": "Go (Golang, Gin, GORM), Node.js, Python, PHP, Laravel" },
+        { "category": "Frontend & Mobile", "items": "JavaScript, React.js, React Native, Vite, Tailwind CSS" },
+        { "category": "Database", "items": "PostgreSQL, MySQL (perancangan skema & optimasi query)" },
+        { "category": "Arsitektur & API", "items": "RESTful API, Integrasi Sistem, Autentikasi & Otorisasi (JWT, OTP), SMPP" },
+        { "category": "Alur Kerja & Tools", "items": "Git, Git Workflow, Docker, Dokumentasi Teknis" }
       ],
       "projects": [
+        {
+          "name": "Edu Zelindra",
+          "tag": "edu.zelindra.my.id",
+          "stack": "Go (Gin, GORM), PostgreSQL, React, Vite, Tailwind CSS",
+          "summary": "Platform bimbingan belajar terintegrasi yang menggabungkan portal pendaftaran publik, CMS blog edukasi, dan LMS multi-peran untuk siswa, tutor, serta admin.",
+          "demo": "../demos/edu-zelindra/index.html"
+        },
         {
           "name": "RecehFoods",
           "tag": "Proyek Mandiri",

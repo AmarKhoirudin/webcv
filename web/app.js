@@ -23,6 +23,12 @@ const els = {
   education: document.getElementById("cv-education"),
   downloadPdf: document.getElementById("download-pdf"),
   printBtn: document.getElementById("print-btn"),
+  modal: document.getElementById("preview-modal"),
+  modalTitle: document.getElementById("modal-title"),
+  modalSub: document.getElementById("modal-sub"),
+  modalOpen: document.getElementById("modal-open"),
+  modalClose: document.getElementById("modal-close"),
+  modalBody: document.getElementById("modal-body"),
   langBtns: document.querySelectorAll("[data-lang]"),
   varBtns: document.querySelectorAll("[data-variant]"),
 };
@@ -156,13 +162,65 @@ function renderProjects(projects) {
 
     top.append(title, tag, summary);
 
+    const foot = document.createElement("div");
+    foot.className = "project-foot";
+
     const stack = document.createElement("p");
     stack.className = "project-stack";
     stack.textContent = p.stack;
+    foot.appendChild(stack);
 
-    card.append(top, stack);
+    if (p.demo || (Array.isArray(p.screenshots) && p.screenshots.length)) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn-preview";
+      btn.textContent = p.demo
+        ? (state.lang === "id" ? "Lihat Demo" : "Interactive Demo")
+        : (state.lang === "id" ? "Lihat Screenshot" : "Screenshots");
+      btn.addEventListener("click", () => openPreview(p));
+      foot.appendChild(btn);
+    }
+
+    card.append(top, foot);
     els.projects.appendChild(card);
   });
+}
+
+function openPreview(project) {
+  clearNode(els.modalBody);
+  els.modalTitle.textContent = project.name;
+  els.modalSub.textContent = project.stack;
+
+  if (project.demo) {
+    els.modalOpen.hidden = false;
+    els.modalOpen.href = project.demo;
+    els.modalOpen.textContent = state.lang === "id" ? "Buka Tab Baru" : "Open Fullscreen";
+
+    const frame = document.createElement("iframe");
+    frame.className = "demo-frame";
+    frame.src = project.demo;
+    frame.title = `${project.name} interactive demo`;
+    frame.loading = "lazy";
+    els.modalBody.appendChild(frame);
+  } else {
+    els.modalOpen.hidden = true;
+  }
+
+  if (Array.isArray(project.screenshots) && project.screenshots.length) {
+    const grid = document.createElement("div");
+    grid.className = "shot-grid";
+    project.screenshots.forEach((src, i) => {
+      const img = document.createElement("img");
+      img.className = "shot-img";
+      img.src = src;
+      img.alt = `${project.name} screenshot ${i + 1}`;
+      img.loading = "lazy";
+      grid.appendChild(img);
+    });
+    els.modalBody.appendChild(grid);
+  }
+
+  els.modal.showModal();
 }
 
 function renderEducation(list) {
@@ -274,6 +332,11 @@ els.varBtns.forEach((btn) => {
 
 els.retryBtn.addEventListener("click", loadCV);
 els.printBtn.addEventListener("click", () => window.print());
+els.modalClose.addEventListener("click", () => els.modal.close());
+els.modal.addEventListener("click", (e) => {
+  if (e.target === els.modal) els.modal.close();
+});
+els.modal.addEventListener("close", () => clearNode(els.modalBody));
 
 loadCV();
 

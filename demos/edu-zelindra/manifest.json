@@ -1,0 +1,264 @@
+{
+  "generatedAt": "2026-11-30T13:23:28.051Z",
+  "filmedAt": "2026-11-23T10:00:00.000Z",
+  "stage": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "stillScale": 2,
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "crf": 18,
+      "webmCrf": 32
+    }
+  },
+  "themes": [
+    "light"
+  ],
+  "tours": {
+    "light": "light/full-tour.mp4"
+  },
+  "scenes": [
+    {
+      "scene": "beranda",
+      "title": "Portal Publik & Kurasi Beranda",
+      "blurb": "Portal interaktif Edu Zelindra dengan kurasi artikel edukasi langsung di beranda.",
+      "ref": null,
+      "assets": {
+        "light": {
+          "stills": [
+            "light/beranda-halaman-blogs-terbuka.png"
+          ],
+          "mp4": "light/beranda.mp4",
+          "webm": null,
+          "poster": "light/beranda.poster.jpg",
+          "seconds": 16.51,
+          "fps": 63.1,
+          "worstGapMs": 46,
+          "motionSeconds": 1.19,
+          "motionGaps": 70,
+          "gaps": [
+            {
+              "label": "<=17ms (60fps)",
+              "count": 51
+            },
+            {
+              "label": "<=34ms (30fps)",
+              "count": 17
+            },
+            {
+              "label": "<=50ms (20fps)",
+              "count": 2
+            },
+            {
+              "label": "<=100ms (10fps)",
+              "count": 0
+            },
+            {
+              "label": "<=250ms",
+              "count": 0
+            },
+            {
+              "label": "slower",
+              "count": 0
+            }
+          ],
+          "spoken": 3
+        }
+      }
+    },
+    {
+      "scene": "arsip-blog",
+      "title": "Pencarian Instan Knowledge Hub",
+      "blurb": "Sistem pencarian dan filter artikel edukasi secara instan dan reaktif.",
+      "ref": null,
+      "assets": {
+        "light": {
+          "stills": [
+            "light/arsip-blog-arsip-blog-pencarian-utbk.png"
+          ],
+          "mp4": "light/arsip-blog.mp4",
+          "webm": null,
+          "poster": "light/arsip-blog.poster.jpg",
+          "seconds": 11.84,
+          "fps": 69.3,
+          "worstGapMs": 32,
+          "motionSeconds": 1.48,
+          "motionGaps": 100,
+          "gaps": [
+            {
+              "label": "<=17ms (60fps)",
+              "count": 74
+            },
+            {
+              "label": "<=34ms (30fps)",
+              "count": 26
+            },
+            {
+              "label": "<=50ms (20fps)",
+              "count": 0
+            },
+            {
+              "label": "<=100ms (10fps)",
+              "count": 0
+            },
+            {
+              "label": "<=250ms",
+              "count": 0
+            },
+            {
+              "label": "slower",
+              "count": 0
+            }
+          ],
+          "spoken": 2
+        }
+      }
+    },
+    {
+      "scene": "reader-mode",
+      "title": "Reader Mode Bersih & Nyaman",
+      "blurb": "Format baca terfokus untuk materi persiapan UTBK-SNBT dan Kedinasan.",
+      "ref": null,
+      "assets": {
+        "light": {
+          "stills": [
+            "light/reader-mode-reader-mode-artikel.png"
+          ],
+          "mp4": "light/reader-mode.mp4",
+          "webm": null,
+          "poster": "light/reader-mode.poster.jpg",
+          "seconds": 10.32,
+          "fps": 55.2,
+          "worstGapMs": 49,
+          "motionSeconds": 2.76,
+          "motionGaps": 134,
+          "gaps": [
+            {
+              "label": "<=17ms (60fps)",
+              "count": 61
+            },
+            {
+              "label": "<=34ms (30fps)",
+              "count": 67
+            },
+            {
+              "label": "<=50ms (20fps)",
+              "count": 6
+            },
+            {
+              "label": "<=100ms (10fps)",
+              "count": 0
+            },
+            {
+              "label": "<=250ms",
+              "count": 0
+            },
+            {
+              "label": "slower",
+              "count": 0
+            }
+          ],
+          "spoken": 2
+        }
+      }
+    },
+    {
+      "scene": "admin-cms",
+      "title": "Admin CMS & Kurasi 1-Klik",
+      "blurb": "Dashboard kurasi artikel modular dengan kontrol pin ke beranda satu klik.",
+      "ref": null,
+      "assets": {
+        "light": {
+          "stills": [
+            "light/admin-cms-admin-cms-kurasi-beranda.png"
+          ],
+          "mp4": "light/admin-cms.mp4",
+          "webm": null,
+          "poster": "light/admin-cms.poster.jpg",
+          "seconds": 10.92,
+          "fps": 61.9,
+          "worstGapMs": 33,
+          "motionSeconds": 0.88,
+          "motionGaps": 54,
+          "gaps": [
+            {
+              "label": "<=17ms (60fps)",
+              "count": 34
+            },
+            {
+              "label": "<=34ms (30fps)",
+              "count": 20
+            },
+            {
+              "label": "<=50ms (20fps)",
+              "count": 0
+            },
+            {
+              "label": "<=100ms (10fps)",
+              "count": 0
+            },
+            {
+              "label": "<=250ms",
+              "count": 0
+            },
+            {
+              "label": "slower",
+              "count": 0
+            }
+          ],
+          "spoken": 2
+        }
+      }
+    },
+    {
+      "scene": "smoke",
+      "title": "It films",
+      "blurb": "The app, pinned and mocked, with the capture and the clock working.",
+      "ref": null,
+      "assets": {
+        "light": {
+          "stills": [
+            "light/smoke.png"
+          ],
+          "mp4": "light/smoke.mp4",
+          "webm": null,
+          "poster": "light/smoke.poster.jpg",
+          "seconds": 4.32,
+          "fps": 0,
+          "worstGapMs": 0,
+          "motionSeconds": 0,
+          "motionGaps": 0,
+          "gaps": [
+            {
+              "label": "<=17ms (60fps)",
+              "count": 0
+            },
+            {
+              "label": "<=34ms (30fps)",
+              "count": 0
+            },
+            {
+              "label": "<=50ms (20fps)",
+              "count": 0
+            },
+            {
+              "label": "<=100ms (10fps)",
+              "count": 0
+            },
+            {
+              "label": "<=250ms",
+              "count": 0
+            },
+            {
+              "label": "slower",
+              "count": 0
+            }
+          ],
+          "spoken": 1
+        }
+      }
+    }
+  ]
+}
