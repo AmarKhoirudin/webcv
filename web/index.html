@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amar Khoirudin - Full Stack Software Engineer</title>
+  <meta name="description" content="CV & Portfolio of Amar Khoirudin, Full Stack Software Engineer.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar" aria-label="Primary controls">
+    <div class="container topbar-inner">
+      <nav class="section-nav" aria-label="Sections">
+        <a href="#profile" data-nav="profile">Profile</a>
+        <a href="#experience" data-nav="experience">Experience</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#education" data-nav="education">Education</a>
+      </nav>
+
+      <div class="controls">
+        <div class="segmented" role="group" aria-label="Language">
+          <button type="button" class="seg-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="seg-btn" data-lang="id" aria-pressed="false">ID</button>
+        </div>
+        <a id="download-pdf" class="btn-primary" href="../cv/out/CV_Amar_Khoirudin_EN_ats.pdf" download>Download PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="container sheet">
+    <div id="state-loading" class="state-box" role="status" aria-live="polite">
+      Loading CV data...
+    </div>
+
+    <div id="state-error" class="state-box state-error" hidden>
+      <p id="error-message">Failed to load CV data.</p>
+      <button type="button" id="retry-btn" class="btn-secondary">Retry</button>
+    </div>
+
+    <div id="cv-content" hidden>
+      <section class="hero" aria-labelledby="cv-name">
+        <div class="hero-text">
+          <h1 id="cv-name">Amar Khoirudin</h1>
+          <p id="cv-role" class="role">Full Stack Software Engineer</p>
+          <ul id="cv-contacts" class="contacts"></ul>
+        </div>
+        <img
+          id="cv-photo"
+          class="avatar"
+          src="../cv/profile.jpg"
+          alt="Amar Khoirudin"
+          width="84"
+          height="84"
+          fetchpriority="high"
+        >
+      </section>
+
+      <hr class="divider">
+
+      <section id="profile" class="section" aria-labelledby="heading-profile">
+        <div class="section-head">
+          <h2 id="heading-profile" class="section-title">PROFILE</h2>
+          <div class="variant-group" role="group" aria-label="Profile tone">
+            <button type="button" class="var-btn is-active" data-variant="ats" aria-pressed="true">ATS</button>
+            <button type="button" class="var-btn" data-variant="hrd" aria-pressed="false">HRD</button>
+            <button type="button" class="var-btn" data-variant="startup" aria-pressed="false">Startup</button>
+          </div>
+        </div>
+        <p id="cv-profile" class="profile-copy"></p>
+      </section>
+
+      <hr class="divider">
+
+      <section id="experience" class="section" aria-labelledby="heading-experience">
+        <h2 id="heading-experience" class="section-title">WORK EXPERIENCE</h2>
+        <div id="cv-experience" class="timeline"></div>
+      </section>
+
+      <hr class="divider">
+
+      <section id="skills" class="section" aria-labelledby="heading-skills">
+        <h2 id="heading-skills" class="section-title">TECHNICAL SKILLS</h2>
+        <dl id="cv-skills" class="skills-list"></dl>
+      </section>
+
+      <hr class="divider">
+
+      <section id="projects" class="section" aria-labelledby="heading-projects">
+        <h2 id="heading-projects" class="section-title">SELECTED PROJECTS</h2>
+        <div id="cv-projects" class="projects-grid"></div>
+      </section>
+
+      <hr class="divider">
+
+      <section id="education" class="section" aria-labelledby="heading-education">
+        <h2 id="heading-education" class="section-title">EDUCATION &amp; TRAINING</h2>
+        <div id="cv-education" class="timeline"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container site-footer">
+    <span>Amar Khoirudin</span>
+    <button type="button" id="print-btn" class="link-btn">Print</button>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
+

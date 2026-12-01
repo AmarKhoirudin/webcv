@@ -1,0 +1,227 @@
+{
+  "shared": {
+    "name": "Amar Khoirudin",
+    "photo": "profile.jpg",
+    "email": "amar.khoi25@gmail.com",
+    "location": "Kalideres, West Jakarta",
+    "linkedin": "linkedin.com/in/amar-khoirudin-130b78192",
+    "github": "github.com/AmarKhoirudin"
+  },
+  "locales": {
+    "en": {
+      "role": "Full Stack Software Engineer",
+      "labels": {
+        "profile": "PROFILE",
+        "experience": "WORK EXPERIENCE",
+        "skills": "TECHNICAL SKILLS",
+        "projects": "SELECTED PROJECTS",
+        "education": "EDUCATION & TRAINING",
+        "page": "Page"
+      },
+      "profiles": {
+        "ats": "Full Stack Software Engineer with 4+ years of production experience building web, mobile, and backend applications using Go (Golang), Node.js, Python, PHP (Laravel), JavaScript, React.js, and React Native. Skilled in RESTful API design, third-party system integration (SMPP, WhatsApp, Gojek API, Midtrans), authentication and access control (OTP delivery systems), MySQL database management, and Git workflow.",
+        "hrd": "Full Stack Developer with 4+ years of shipping live web, mobile, and messaging systems. Built Laravel web apps, React.js interfaces, and React Native mobile apps alongside Go, Node.js, and Python backend services (SMPP servers, bulk SMS routing, WhatsApp OTP). Ready to own features end-to-end across frontend logic, APIs, and database.",
+        "startup": "Started in industrial automation, switched to software through a bootcamp, and spent the last six years shipping real web and mobile products across agency projects, client apps, and messaging platforms. Comfortable building end-to-end across React.js, React Native, Laravel, Go, Node.js, and Python, from database schema and custom SMPP servers to my own food-delivery app (RecehFoods)."
+      },
+      "experience": [
+        {
+          "period": "2025 - 2026",
+          "role": "Full Stack Web Developer",
+          "company": "Zentrix Digital Media",
+          "links": "newsms.zentrixdigitalmedia.com  |  wa.zentrixdigitalmedia.com",
+          "bullets": [
+            "Architected modular backend services and RESTful APIs in Go (Golang), Node.js, and Python for SMS and WhatsApp messaging platforms.",
+            "Built a custom Node.js SMPP protocol server handling 500K-1M daily SMS messages with reliable routing and delivery tracking.",
+            "Developed WhatsApp OTP delivery and access control workflows using Python (business logic) and Go (API engine).",
+            "Managed MySQL schema design, server-side logic, and third-party gateway integrations for live production portals."
+          ]
+        },
+        {
+          "period": "2022 - 2025",
+          "role": "Full Stack Mobile & Web Developer",
+          "company": "Mobile Data Indonesia",
+          "bullets": [
+            "Delivered 2-3 cross-platform mobile applications using React Native for external business clients.",
+            "Built responsive web interfaces with React.js and integrated RESTful APIs across backend services.",
+            "Owned full software delivery lifecycle from requirement analysis and implementation to production deployment."
+          ]
+        },
+        {
+          "period": "2020 - 2022",
+          "role": "Web Developer",
+          "company": "PT. Rubic Kirana Solusindo",
+          "links": "rubicweb.com",
+          "bullets": [
+            "Shipped 5+ production web applications using PHP and Laravel (including POS, accounting, and SaaS auth platforms), covering authentication, role-based admin panels, and data management.",
+            "Handled client requirements, database design in MySQL, and production deployment end-to-end."
+          ]
+        }
+      ],
+      "skills": [
+        { "category": "Backend", "items": "Go (Golang), Node.js, Python, PHP, Laravel" },
+        { "category": "Frontend & Mobile", "items": "JavaScript, React.js, React Native" },
+        { "category": "Database", "items": "MySQL (schema design & query optimization)" },
+        { "category": "Architecture & APIs", "items": "RESTful API, System Integration, Authentication & Authorization, SMPP" },
+        { "category": "Workflow & Tools", "items": "Git, Git Workflow, Technical Documentation" }
+      ],
+      "projects": [
+        {
+          "name": "RecehFoods",
+          "tag": "Personal Project",
+          "stack": "React Native, Gojek API, Midtrans",
+          "summary": "End-to-end food ordering mobile app integrating Gojek API for driver delivery management and Midtrans for online payments."
+        },
+        {
+          "name": "Akuntans",
+          "tag": "Client Production",
+          "stack": "PHP, Laravel, MySQL",
+          "summary": "Financial management and mobile point-of-sale (POS) web system built and deployed for small business operations."
+        },
+        {
+          "name": "SMS Delivery System",
+          "tag": "newsms.zentrixdigitalmedia.com",
+          "stack": "Go (Golang), MySQL, RESTful API",
+          "summary": "Full web dashboard and backend message routing engine engineered for bulk SMS delivery."
+        },
+        {
+          "name": "WhatsApp OTP & Bot Platform",
+          "tag": "wa.zentrixdigitalmedia.com",
+          "stack": "Python, Go (Golang), JavaScript",
+          "summary": "Automated WhatsApp messaging bot and high-throughput OTP delivery platform separating Python workflow logic from Go API execution."
+        },
+        {
+          "name": "SMPP Protocol Server",
+          "tag": "Messaging Infrastructure",
+          "stack": "Node.js, SMPP",
+          "summary": "Custom SMPP protocol server implementation supporting compliant carrier connections and high-volume SMS traffic."
+        },
+        {
+          "name": "FBM Bulk Messaging",
+          "tag": "Automation Pipeline",
+          "stack": "Node.js, Python",
+          "summary": "Automated bulk messaging pipeline coordinating scheduled dispatch and delivery processing across workers."
+        }
+      ],
+      "education": [
+        {
+          "period": "2019 - 2020",
+          "institution": "Pondok IT",
+          "program": "Programming Bootcamp (Intensive Web & Software Development Training)"
+        },
+        {
+          "period": "2016 - 2019",
+          "institution": "SMKN 1 Cibinong",
+          "program": "Industrial & Automation Engineering"
+        }
+      ]
+    },
+    "id": {
+      "role": "Full Stack Software Engineer",
+      "labels": {
+        "profile": "PROFIL",
+        "experience": "PENGALAMAN KERJA",
+        "skills": "KEAHLIAN TEKNIS",
+        "projects": "PROYEK PILIHAN",
+        "education": "PENDIDIKAN & PELATIHAN",
+        "page": "Halaman"
+      },
+      "profiles": {
+        "ats": "Full Stack Software Engineer dengan pengalaman 4+ tahun membangun aplikasi web, mobile, dan layanan backend menggunakan Go (Golang), Node.js, Python, PHP (Laravel), JavaScript, React.js, dan React Native. Berpengalaman merancang RESTful API, integrasi sistem pihak ketiga (SMPP, WhatsApp, Gojek API, Midtrans), autentikasi dan kontrol akses (sistem pengiriman OTP), manajemen database MySQL, serta Git workflow.",
+        "hrd": "Full Stack Developer dengan pengalaman 4+ tahun merilis aplikasi web, mobile, dan sistem messaging di produksi. Membangun aplikasi web Laravel, antarmuka React.js, dan aplikasi mobile React Native berdampingan dengan layanan backend Go, Node.js, dan Python (SMPP server, routing SMS massal, OTP WhatsApp). Siap menangani fitur end-to-end dari logika frontend, API, hingga database.",
+        "startup": "Berawal dari jurusan otomasi industri, beralih ke software lewat bootcamp, dan 6 tahun terakhir merilis produk web dan mobile nyata lewat proyek agency web, aplikasi klien, hingga platform messaging. Nyaman membangun fitur end-to-end di React.js, React Native, Laravel, Go, Node.js, dan Python, dari skema database dan custom SMPP server sampai aplikasi pesan-antar makanan mandiri RecehFoods."
+      },
+      "experience": [
+        {
+          "period": "2025 - 2026",
+          "role": "Full Stack Web Developer",
+          "company": "Zentrix Digital Media",
+          "links": "newsms.zentrixdigitalmedia.com  |  wa.zentrixdigitalmedia.com",
+          "bullets": [
+            "Merancang layanan backend modular dan RESTful API dengan Go (Golang), Node.js, dan Python untuk platform messaging SMS dan WhatsApp.",
+            "Membangun custom SMPP server berbasis Node.js untuk menangani 500 ribu hingga 1 juta trafik SMS harian beserta pelacakan pengiriman.",
+            "Mengembangkan sistem pengiriman OTP WhatsApp dan kontrol akses menggunakan Python (logika bisnis) dan Go (engine API).",
+            "Mengelola arsitektur database MySQL, logika server-side, dan integrasi gateway pihak ketiga untuk portal produksi aktif."
+          ]
+        },
+        {
+          "period": "2022 - 2025",
+          "role": "Full Stack Mobile & Web Developer",
+          "company": "Mobile Data Indonesia",
+          "bullets": [
+            "Mengembangkan 2-3 aplikasi mobile lintas platform menggunakan React Native untuk berbagai klien bisnis.",
+            "Membangun antarmuka web responsif dengan React.js serta mengintegrasikan RESTful API ke layanan backend.",
+            "Menangani siklus pengembangan menyeluruh mulai dari perencanaan, implementasi, hingga rilis produksi."
+          ]
+        },
+        {
+          "period": "2020 - 2022",
+          "role": "Web Developer",
+          "company": "PT. Rubic Kirana Solusindo",
+          "links": "rubicweb.com",
+          "bullets": [
+            "Menyelesaikan 5+ aplikasi web produksi menggunakan PHP dan Laravel (termasuk sistem POS, akuntansi, dan autentikasi SaaS), mencakup autentikasi, panel admin, dan manajemen data.",
+            "Menangani kebutuhan klien, perancangan database MySQL, serta deployment produksi secara mandiri."
+          ]
+        }
+      ],
+      "skills": [
+        { "category": "Backend", "items": "Go (Golang), Node.js, Python, PHP, Laravel" },
+        { "category": "Frontend & Mobile", "items": "JavaScript, React.js, React Native" },
+        { "category": "Database", "items": "MySQL (perancangan skema & optimasi query)" },
+        { "category": "Arsitektur & API", "items": "RESTful API, Integrasi Sistem, Autentikasi & Otorisasi, SMPP" },
+        { "category": "Alur Kerja & Tools", "items": "Git, Git Workflow, Dokumentasi Teknis" }
+      ],
+      "projects": [
+        {
+          "name": "RecehFoods",
+          "tag": "Proyek Mandiri",
+          "stack": "React Native, Gojek API, Midtrans",
+          "summary": "Aplikasi mobile pesan-antar makanan yang mengintegrasikan Gojek API untuk pengiriman driver dan Midtrans untuk pembayaran online."
+        },
+        {
+          "name": "Akuntans",
+          "tag": "Produksi Klien",
+          "stack": "PHP, Laravel, MySQL",
+          "summary": "Sistem web manajemen keuangan dan kasir (POS) yang dibangun dan dirilis untuk operasional usaha kecil."
+        },
+        {
+          "name": "SMS Delivery System",
+          "tag": "newsms.zentrixdigitalmedia.com",
+          "stack": "Go (Golang), MySQL, RESTful API",
+          "summary": "Dashboard web dan mesin routing pesan backend penuh yang dirancang untuk pengiriman SMS massal."
+        },
+        {
+          "name": "Platform OTP & Bot WhatsApp",
+          "tag": "wa.zentrixdigitalmedia.com",
+          "stack": "Python, Go (Golang), JavaScript",
+          "summary": "Bot otomasi pesan WhatsApp dan platform pengiriman OTP yang memisahkan logika alur kerja Python dari eksekusi API Go."
+        },
+        {
+          "name": "SMPP Protocol Server",
+          "tag": "Infrastruktur Messaging",
+          "stack": "Node.js, SMPP",
+          "summary": "Implementasi custom SMPP server untuk koneksi protokol SMS berstandar carrier pada trafik bervolume tinggi."
+        },
+        {
+          "name": "FBM Bulk Messaging",
+          "tag": "Pipeline Otomasi",
+          "stack": "Node.js, Python",
+          "summary": "Pipeline otomasi pengiriman pesan massal untuk penjadwalan dan pemrosesan distribusi pesan."
+        }
+      ],
+      "education": [
+        {
+          "period": "2019 - 2020",
+          "institution": "Pondok IT",
+          "program": "Programming Bootcamp (Pelatihan Intensif Pengembangan Web & Software)"
+        },
+        {
+          "period": "2016 - 2019",
+          "institution": "SMKN 1 Cibinong",
+          "program": "Teknik Otomasi Industri"
+        }
+      ]
+    }
+  }
+}
+
